@@ -1,6 +1,6 @@
 <div align="center" dir="rtl">
 
-# Apathex Greenhouse
+<img src="assets/social-preview.jpg" alt="Apathex Greenhouse من Progrex: إطار لامركزي آمن للبيوت الزراعية الذكية" width="100%">
 
 ### إطار لامركزي آمن للبيوت الزراعية الذكية قائم على إنترنت الأشياء (SDIGF)
 
@@ -8,10 +8,6 @@
 البيت يرعى نباتاته بنفسه، ولا يملك شخص واحد أن يغيّر طريقة عمله.
 
 [English](README.md) · [نظرة عامة](docs/01-overview.md) · [المعمارية](docs/02-architecture.md) · [الأمان](docs/04-trust-and-approval.md) · [الاستخدامات والشراكة](docs/11-use-cases-and-partnership.md)
-
-<img src="assets/photos/exhibition-live-demo.jpg" alt="النموذج الأولي تحت إضاءة النمو بجانب لوحة التحكم الحية" width="100%">
-
-<sub>النموذج العامل خلال المعرض، وإلى جانبه لوحة التحكم الحية.</sub>
 
 </div>
 
@@ -64,6 +60,10 @@
 ## من الواقع
 
 </div>
+
+<img src="assets/photos/exhibition-live-demo.jpg" alt="النموذج الأولي تحت إضاءة النمو بجانب لوحة التحكم الحية" width="100%">
+
+<div dir="rtl"><sub>النموذج العامل خلال المعرض، وإلى جانبه لوحة التحكم الحية.</sub></div>
 
 <table>
 <tr>
