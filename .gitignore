@@ -1,0 +1,14 @@
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Never publish anything from the private project here
+*.env
+.env*
+*.pem
+secrets.h
