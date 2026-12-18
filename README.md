@@ -1,6 +1,6 @@
 <div align="center">
 
-# Apathex Greenhouse
+<img src="assets/social-preview.jpg" alt="Apathex Greenhouse by Progrex: a secure, decentralized IoT greenhouse framework" width="100%">
 
 ### A Secure and Decentralized IoT-Based Greenhouse Framework (SDIGF)
 
@@ -14,10 +14,6 @@ The greenhouse keeps itself alive, and no single person can change how it runs.
 ![Zero Trust](https://img.shields.io/badge/Zero%20Trust-ECDSA%20P--256-0D47A1?style=flat-square)
 ![Audit](https://img.shields.io/badge/Audit-Tamper--evident-4A148C?style=flat-square)
 ![Status](https://img.shields.io/badge/Prototype-Tested%20%26%20exhibited-B71C1C?style=flat-square)
-
-<img src="assets/photos/exhibition-live-demo.jpg" alt="The Apathex Greenhouse prototype under its grow light, beside the live control dashboard" width="100%">
-
-<sub>The working prototype at exhibition, running beside its live dashboard.</sub>
 
 </div>
 
@@ -68,6 +64,10 @@ These are **technical guarantees, not administrative policies**, and every one c
 ---
 
 ## See it
+
+<img src="assets/photos/exhibition-live-demo.jpg" alt="The Apathex Greenhouse prototype under its grow light, beside the live control dashboard" width="100%">
+
+<sub>The working prototype at exhibition, running beside its live dashboard.</sub>
 
 <table>
 <tr>
